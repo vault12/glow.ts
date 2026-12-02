@@ -51,19 +51,19 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@jest/types": "30.4.1",
-    "@microsoft/api-extractor": "7.59.1",
+    "@jest/types": "30.5.1",
+    "@microsoft/api-extractor": "7.60.2",
     "@types/jest": "30.0.0",
-    "@types/node": "24.5.2",
-    "eslint": "10.6.0",
-    "jest": "30.4.2",
-    "jest-environment-jsdom": "30.4.1",
+    "@types/node": "24.19.4",
+    "eslint": "10.16.0",
+    "jest": "30.5.2",
+    "jest-environment-jsdom": "30.5.2",
     "jest-localstorage-mock": "2.4.26",
-    "ts-jest": "29.4.11",
+    "ts-jest": "29.4.15",
     "ts-node": "10.9.2",
-    "typescript": "5.8.2",
-    "typescript-eslint": "8.62.0",
-    "unplugin-dts": "1.0.3",
-    "vite": "8.1.0"
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0",
+    "unplugin-dts": "1.1.2",
+    "vite": "8.4.1"
   }
 }
